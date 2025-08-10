@@ -25,15 +25,5 @@ public class YarnQuestFunctions : MonoBehaviour
         if (gameObject == null) return false;
         var giver = gameObject.GetComponent<QuestGiver>();
         return giver != null && giver.TryGiveQuest(questId);
-        //// Найти первый QuestGiver в сцене
-        //var giver = Object.FindFirstObjectByType<QuestGiver>();
-        //if (giver == null)
-        //{
-        //    Debug.LogWarning("YarnQuestFunctions: QuestGiver не найден в сцене");
-        //    return false;
-        //}
-
-        //// Делегируем логику
-        //return giver.TryGiveQuest(questId);
     }
 }

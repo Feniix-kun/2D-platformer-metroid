@@ -6,7 +6,6 @@ public class FadeController : MonoBehaviour
 {
     [SerializeField] private Image fadeImage;
 
-    // Переход от прозрачности 0 к 1 за duration секунд
     public IEnumerator FadeOut(float duration)
     {
         float t = 0f;
@@ -20,7 +19,6 @@ public class FadeController : MonoBehaviour
         }
     }
 
-    // Переход от 1 к 0
     public IEnumerator FadeIn(float duration)
     {
         float t = 0f;

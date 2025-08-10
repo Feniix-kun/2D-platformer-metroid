@@ -28,8 +28,6 @@ public class MainMenu : MonoBehaviour
         loadButton.onClick.AddListener(LoadGame);
         quitButton.onClick.AddListener(QuitGame);
 
-        // Пока отключаем кнопку загрузки
-        //loadButton.interactable = false;
         
         if (screenFader == null)
         {
@@ -108,7 +106,7 @@ public class MainMenu : MonoBehaviour
     private void QuitGame()
     {
 #if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false; // Для выхода из Play Mode в редакторе
+        UnityEditor.EditorApplication.isPlaying = false; 
 #else
         Application.Quit(); // Для билда игры
 #endif

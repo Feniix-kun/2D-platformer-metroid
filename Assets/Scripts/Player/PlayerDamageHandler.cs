@@ -16,7 +16,6 @@ public class PlayerDamageHandler : MonoBehaviour
     public bool shortHit {  get; private set; }
     public bool IsDead { get; private set; }
     private bool IsKnockedback = false;
-    //private bool isDie = false;
     private readonly float deathDelay = 1.5f;
 
     public void Awake()
@@ -33,8 +32,6 @@ public class PlayerDamageHandler : MonoBehaviour
         {
             manager = FindAnyObjectByType<UIManager>();
         }
-        //currentHealth = maxHealth;
-        //healthBar.SetHealth(currentHealth / maxHealth);
         manager.SetHealth(currentHealth / maxHealth);
     }
 
@@ -53,9 +50,6 @@ public class PlayerDamageHandler : MonoBehaviour
         manager.SetHealth(currentHealth / maxHealth);
         if (currentHealth <= 0f)
         {
-            //playerMovement.isDie = true;
-            //IsDead = true;
-            //StartCoroutine(DelayedDeath());
             Die();
             return;
         }
@@ -90,8 +84,6 @@ public class PlayerDamageHandler : MonoBehaviour
         if (collision.CompareTag("DeathZone"))
         {
             currentHealth = 0f;
-            //playerMovement.isDie = true;
-            //IsDead = true;
             manager.SetHealth(currentHealth / maxHealth);
             Die();
         }
@@ -124,10 +116,8 @@ public class PlayerDamageHandler : MonoBehaviour
     private IEnumerator DelayedDeath()
     {
         Debug.Log("deahtpanel");
-        // Ждём на игровом таймере deathDelay секунд
         yield return new WaitForSeconds(deathDelay);
 
-        // Показываем панель
         if (deathUI != null)
             deathUI.ShowDeathPanel();
         else

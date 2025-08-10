@@ -6,10 +6,8 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
 
-    // ID точки спавна, которую нужно использовать после загрузки сцены
     public string NextSpawnID = "StartGame";
 
-    // Флаг первого входа, чтобы один раз запустить вводный диалог
     private bool FirstSpawn = true;
 
     private void Awake()
@@ -26,42 +24,6 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    //private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
-    //{
-    //    // Находим игрока
-    //    var player = FindAnyObjectByType<PlayerMovement>();
-    //    if (player == null)
-    //    {
-    //        Debug.LogWarning("PlayerController не найден в сцене " + scene.name);
-    //        return;
-    //    }
-
-    //    // Находим все маркеры SpawnPointMarker в сцене
-    //    //var markers = FindObjectsOfType<SpawnPointMarker>();
-    //    //var markers = Object.FindObjectsByType<SpawnPointMarker>(
-    //    //    FindObjectsSortMode.None,
-    //    //    includeInactive: false
-    //    //);
-    //    // Ищем тот, чей spawnID совпадает с нужным
-    //    var markers = Object.FindObjectsByType<SpawnPointMarker>(FindObjectsInactive.Include,FindObjectsSortMode.None);
-    //    foreach (var marker in markers)
-    //    {
-    //        if (marker.spawnID == NextSpawnID)
-    //        {
-    //            player.transform.position = marker.transform.position;
-    //            break;
-    //        }
-    //    }
-
-    //    //if (FirstSpawn)
-    //    //{
-    //    //    FirstSpawn = false;
-    //    //    var runner = FindAnyObjectByType<DialogueRunner>();
-    //    //    if (runner != null)
-    //    //        runner.StartDialogue("IntroWithNPC");
-    //    //}
-    //}
-
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         if (scene.name == "Bootstrap")
@@ -73,7 +35,6 @@ public class GameManager : MonoBehaviour
 
     private System.Collections.IEnumerator HandleSceneLoaded()
     {
-        // Ждём 1 кадр, пока сцена полностью инициализируется
         yield return null;
 
         var player = FindAnyObjectByType<PlayerMovement>();
@@ -87,17 +48,10 @@ public class GameManager : MonoBehaviour
             FindObjectsInactive.Include,
             FindObjectsSortMode.None
         );
-        //Debug.Log($"[GameManager] Найдено SpawnPointMarker: {markers.Length}");
         foreach (var marker in markers)
         {
-            //Debug.Log($"[GameManager] Marker ID = '{marker.spawnID}', GameObject = '{marker.gameObject.name}'");
-            //string name1 = marker.spawnID;
-            //string name2 = NextSpawnID;
-            //Debug.Log(name1);
-            //Debug.Log(name2);
             if (marker.spawnID.ToString() == NextSpawnID.ToString())
             {
-                //Debug.Log("!!!!");
                 player.transform.position = marker.transform.position;
                 break;
             }
@@ -107,9 +61,6 @@ public class GameManager : MonoBehaviour
         {
             FirstSpawn = false;
             FirstDialog(player);
-            //var runner = FindAnyObjectByType<DialogueRunner>();
-            //if (runner != null)
-            //    runner.StartDialogue("Intro");
         }
         Time.timeScale = 1f;
     }
@@ -122,12 +73,10 @@ public class GameManager : MonoBehaviour
         var runner = FindAnyObjectByType<DialogueRunner>();
         if (runner != null)
         {
-            // Подписываемся на событие окончания диалога
             runner.onDialogueComplete.AddListener(() =>
             {
                 playerMovement.SetIsDialogue(false);
 
-                // И отписываемся, чтобы не было лишних вызовов
                 runner.onDialogueComplete.RemoveAllListeners();
             });
 

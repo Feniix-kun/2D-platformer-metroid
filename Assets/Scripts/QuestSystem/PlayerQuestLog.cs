@@ -8,7 +8,6 @@ public class PlayerQuestLog : MonoBehaviour
 
     public void AddQuest(Quest quest)
     {
-        // Клонируем квест, чтобы не менять оригинал у NPC
         Quest newQuest = new Quest
         {
             questId = quest.questId,

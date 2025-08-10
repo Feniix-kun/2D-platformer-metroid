@@ -1,89 +1,19 @@
-//using System.Collections.Generic;
-//using UnityEngine;
-//using UnityEngine.SceneManagement;
 
-//public class PlayerDataTransfer : MonoBehaviour
-//{
-//    public static PlayerDataTransfer Instance { get; private set; }
-
-//    private PlayerStatsData savedPlayerData;
-//    private List<Quest> savedQuests;
-//    public bool HasLoadedData { get; private set; } = false;
-
-//    private void Awake()
-//    {
-//        if (Instance == null)
-//        {
-//            Instance = this;
-//            DontDestroyOnLoad(gameObject);
-//            SceneManager.sceneLoaded += OnSceneLoaded;
-//        }
-//        else
-//        {
-//            Destroy(gameObject);
-//        }
-//    }
-
-//    private void OnDestroy()
-//    {
-//        SceneManager.sceneLoaded -= OnSceneLoaded;
-//    }
-
-//    public void StoreDataFromPlayer()
-//    {
-//        var player = FindFirstObjectByType<PlayerStats>();
-//        if (player == null) return;
-
-//        savedPlayerData = player.GetPlayersData();
-//        savedQuests = player.GetQuestList();
-//        HasLoadedData = false; // сброс флага, чтобы потом можно было загрузить
-//    }
-
-//    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
-//    {
-//        ApplyDataToPlayer();
-//    }
-
-//    public void ApplyDataToPlayer()
-//    {
-//        var player = FindFirstObjectByType<PlayerStats>();
-//        if (player == null) return;
-
-//        player.SetPlayersData(savedPlayerData, savedQuests);
-//        HasLoadedData = true;
-//    }
-//}
 
 using System.Collections.Generic;
 using System.IO;
-using UnityEditor.Overlays;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using Yarn.Unity;
 
 public class PlayerDataTransfer : MonoBehaviour
 {
     public static PlayerDataTransfer Instance { get; private set; }
 
-    //public int coinAmount;
-    //public int healPotionAmount;
-    //public float currentHealth;
-    //public int damage;
-    //public int defense;
-    //public float maxHealth;
-    //public List<Quest> activeQuests;
-
     private PlayerStatsData playerStatsData;
     private List<Quest> activeQuests;
     private YarnVariablesSaver yarnSaver;
 
     public bool HasLoadedData { get; private set; } = false;
-
-
-    private void Start()
-    {
-        //SceneManager.LoadScene("Village");
-    }
 
     private void Awake()
     {

@@ -37,18 +37,6 @@ public class DeathUIManager : MonoBehaviour
         managerUI.SetIsDeathPanel(true);
     }
 
-    //private void OnLoadClicked()
-    //{
-    //    if (PlayerDataTransfer.Instance.CheckSave("saveData"))
-    //    {
-    //        GameManager.Instance.NextSpawnID = "StartGame";
-    //        GameManager.Instance.SetIsStartGame(false);
-
-    //        SceneManager.sceneLoaded += OnSceneLoaded;
-    //        SceneManager.LoadScene("Village");
-    //        managerUI.SetIsDeathPanel(false);
-    //    }
-    //}
 
     private void OnLoadClicked()
     {

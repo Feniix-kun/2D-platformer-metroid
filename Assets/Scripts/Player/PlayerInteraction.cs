@@ -10,7 +10,6 @@ public class PlayerInteraction : MonoBehaviour
 
     private void Start()
     {
-        // Кэшируем всех NPC один раз
         allNpcs = FindObjectsByType<NpcBubble>(FindObjectsSortMode.None);
     }
 

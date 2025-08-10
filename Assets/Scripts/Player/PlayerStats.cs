@@ -29,11 +29,6 @@ public class PlayerStats : MonoBehaviour
         {
             manager = FindAnyObjectByType<UIManager>();
         }
-        //if (PlayerDataTransfer.Instance != null && PlayerDataTransfer.Instance.HasLoadedData)
-        //{
-        //    Debug.Log("test загрузки");
-        //    return;
-        //}
         if (PlayerDataTransfer.Instance != null && PlayerDataTransfer.Instance.HasLoadedData)
         {
             Debug.Log("test загрузки");
@@ -55,21 +50,6 @@ public class PlayerStats : MonoBehaviour
                 upgradeManager.SetWeaponUpgradeLevel(damageCount);
             }
         }
-        //coinAmount = playerData.coinAmount;
-        //healPotionAmount = playerData.healPotionAmount;
-        //manager.setPotionHeal(healPotionAmount);
-        //manager.SetCoin(coinAmount);
-        //damageCount = playerData.damage;
-        //defenseCount = playerData.defense;
-        //maxHealth = playerData.maxHealth;
-        //if (upgradeManager != null)
-        //{
-        //    upgradeManager.SetArmorUpgradeLevel(defenseCount);
-        //    upgradeManager.SetWeaponUpgradeLevel(damageCount);
-        //}
-        Debug.Log("second");
-        //upgradeManager.SetArmorUpgradeLevel(defenseCount);
-        //upgradeManager.SetWeaponUpgradeLevel(damageCount);
     }
 
     public void AddCoins(int amount)
