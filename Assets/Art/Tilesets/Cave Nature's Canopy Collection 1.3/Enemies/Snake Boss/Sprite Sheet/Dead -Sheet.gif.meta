@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 1bf9315bf0e43194a9de53fcf2a210a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2241539601213100899
+    second: Dead -Sheet_0
+  - first:
+      213: 6751799407909396432
+    second: Dead -Sheet_1
+  - first:
+      213: 1789360428373607388
+    second: Dead -Sheet_2
+  - first:
+      213: 6084519727626982985
+    second: Dead -Sheet_3
+  - first:
+      213: -368565426902831020
+    second: Dead -Sheet_4
+  - first:
+      213: -8075427908483353646
+    second: Dead -Sheet_5
+  - first:
+      213: -7523517259707978988
+    second: Dead -Sheet_6
+  - first:
+      213: -1667766415311574584
+    second: Dead -Sheet_7
+  - first:
+      213: 2526652754713293723
+    second: Dead -Sheet_8
+  - first:
+      213: -7730603432310077277
+    second: Dead -Sheet_9
+  - first:
+      213: 4746489515086421928
+    second: Dead -Sheet_10
+  - first:
+      213: 864015767390820708
+    second: Dead -Sheet_11
+  - first:
+      213: 632581658400089114
+    second: Dead -Sheet_12
+  - first:
+      213: -5050119163866634451
+    second: Dead -Sheet_13
+  - first:
+      213: -5236005474195125642
+    second: Dead -Sheet_14
+  - first:
+      213: -5499588358921955309
+    second: Dead -Sheet_15
+  - first:
+      213: -8300858982380565732
+    second: Dead -Sheet_16
+  - first:
+      213: 4526563267684361373
+    second: Dead -Sheet_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dead -Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ce8bfdb9374e0e0800000000000000
+      internalID: -2241539601213100899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfd127f9c533bd50800000000000000
+      internalID: 6751799407909396432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3895444d515d810800000000000000
+      internalID: 1789360428373607388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9461012847e807450800000000000000
+      internalID: 6084519727626982985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45077fc62b792eaf0800000000000000
+      internalID: -368565426902831020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3f2994a115eef80800000000000000
+      internalID: -8075427908483353646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41be591e9e8179790800000000000000
+      internalID: -7523517259707978988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9e60f0847ead8e0800000000000000
+      internalID: -1667766415311574584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93b27b2b49701320800000000000000
+      internalID: 2526652754713293723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a80eb5032167b490800000000000000
+      internalID: -7730603432310077277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af97d4e01beed140800000000000000
+      internalID: 4746489515086421928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4699aaf33c99dfb00800000000000000
+      internalID: 864015767390820708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a146d50baa167c800800000000000000
+      internalID: 632581658400089114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 2088
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27265c806f5ae9b0800000000000000
+      internalID: -5050119163866634451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a499443c8f557b0800000000000000
+      internalID: -5236005474195125642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 2408
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318559f86898da3b0800000000000000
+      internalID: -5499588358921955309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 2568
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b88904cbc6dcc80800000000000000
+      internalID: -8300858982380565732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead -Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 2728
+        y: 0
+        width: 146
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9468a72f4591de30800000000000000
+      internalID: 4526563267684361373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dead -Sheet_0: -2241539601213100899
+      Dead -Sheet_1: 6751799407909396432
+      Dead -Sheet_10: 4746489515086421928
+      Dead -Sheet_11: 864015767390820708
+      Dead -Sheet_12: 632581658400089114
+      Dead -Sheet_13: -5050119163866634451
+      Dead -Sheet_14: -5236005474195125642
+      Dead -Sheet_15: -5499588358921955309
+      Dead -Sheet_16: -8300858982380565732
+      Dead -Sheet_17: 4526563267684361373
+      Dead -Sheet_2: 1789360428373607388
+      Dead -Sheet_3: 6084519727626982985
+      Dead -Sheet_4: -368565426902831020
+      Dead -Sheet_5: -8075427908483353646
+      Dead -Sheet_6: -7523517259707978988
+      Dead -Sheet_7: -1667766415311574584
+      Dead -Sheet_8: 2526652754713293723
+      Dead -Sheet_9: -7730603432310077277
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

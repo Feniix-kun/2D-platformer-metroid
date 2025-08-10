@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: e1b8f0b353ef54f4eaf14776598ea1be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2332763224425795577
+    second: Jitsu - Snail large darkmode_0
+  - first:
+      213: -4770189941182759615
+    second: Jitsu - Snail large darkmode_1
+  - first:
+      213: -1314938568139102459
+    second: Jitsu - Snail large darkmode_2
+  - first:
+      213: 1523357781633773722
+    second: Jitsu - Snail large darkmode_3
+  - first:
+      213: 7972364449669246826
+    second: Jitsu - Snail large darkmode_4
+  - first:
+      213: 4534997829984981832
+    second: Jitsu - Snail large darkmode_5
+  - first:
+      213: -2232074578429675882
+    second: Jitsu - Snail large darkmode_6
+  - first:
+      213: -7082818270152789232
+    second: Jitsu - Snail large darkmode_7
+  - first:
+      213: -4446225045022996926
+    second: Jitsu - Snail large darkmode_8
+  - first:
+      213: -8977426023184536166
+    second: Jitsu - Snail large darkmode_9
+  - first:
+      213: 5245570830139140543
+    second: Jitsu - Snail large darkmode_10
+  - first:
+      213: 6077607546027045461
+    second: Jitsu - Snail large darkmode_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jitsu - Snail large darkmode_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 287
+        width: 38
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7007107f43c50afd0800000000000000
+      internalID: -2332763224425795577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jitsu - Snail large darkmode_1
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 288
+        width: 38
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14df8a4a581eccdb0800000000000000
+      internalID: -4770189941182759615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jitsu - Snail large darkmode_2
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 289
+        width: 38
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507ab90d65660cde0800000000000000
+      internalID: -1314938568139102459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jitsu - Snail large darkmode_3
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 191
+        width: 69
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90bb10d4dd042510800000000000000
+      internalID: 1523357781633773722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jitsu - Snail large darkmode_4
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 191
+        width: 70
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fec724a3783ae60800000000000000
+      internalID: 7972364449669246826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jitsu - Snail large darkmode_5
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 191
+        width: 67
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8431c69bf7c8fee30800000000000000
+      internalID: 4534997829984981832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jitsu - Snail large darkmode_6
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 95
+        width: 69
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696f4883ff31601e0800000000000000
+      internalID: -2232074578429675882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jitsu - Snail large darkmode_7
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 95
+        width: 69
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01375e64f46c4bd90800000000000000
+      internalID: -7082818270152789232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jitsu - Snail large darkmode_8
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 95
+        width: 69
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24685ffe0e5db42c0800000000000000
+      internalID: -4446225045022996926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jitsu - Snail large darkmode_9
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1
+        width: 37
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9decbaa896c96380800000000000000
+      internalID: -8977426023184536166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jitsu - Snail large darkmode_10
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 0
+        width: 37
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb92896b0e20cc840800000000000000
+      internalID: 5245570830139140543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jitsu - Snail large darkmode_11
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 0
+        width: 37
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552fc21dcdff75450800000000000000
+      internalID: 6077607546027045461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Jitsu - Snail large darkmode_0: -2332763224425795577
+      Jitsu - Snail large darkmode_1: -4770189941182759615
+      Jitsu - Snail large darkmode_10: 5245570830139140543
+      Jitsu - Snail large darkmode_11: 6077607546027045461
+      Jitsu - Snail large darkmode_2: -1314938568139102459
+      Jitsu - Snail large darkmode_3: 1523357781633773722
+      Jitsu - Snail large darkmode_4: 7972364449669246826
+      Jitsu - Snail large darkmode_5: 4534997829984981832
+      Jitsu - Snail large darkmode_6: -2232074578429675882
+      Jitsu - Snail large darkmode_7: -7082818270152789232
+      Jitsu - Snail large darkmode_8: -4446225045022996926
+      Jitsu - Snail large darkmode_9: -8977426023184536166
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
